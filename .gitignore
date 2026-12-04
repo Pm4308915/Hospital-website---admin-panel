@@ -1,13 +1,18 @@
 # Compiled Java artifacts
-bin/
 target/
+bin/
 *.class
 *.jar
 *.war
 
-# Private runtime logs and credentials
+# Environment & Secrets
+.env
+.env.local
 private/*.log
 private/admin.properties
+
+# Uploaded media (runtime user uploads)
+uploads/
 
 # OS / IDE / Python artifacts
 .DS_Store

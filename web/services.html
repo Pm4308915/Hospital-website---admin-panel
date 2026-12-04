@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medical Services | Shreya Hospital</title>
+  <link rel="icon" type="image/png" href="/images/cropped-shreya-192x192.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div id="cms-topbar"></div>
+  <div id="cms-header"></div>
+
+  <section class="page-banner" style="background:linear-gradient(135deg,var(--primary),var(--primary-light));color:#fff;padding:3rem 0;">
+    <div class="container">
+      <h1 style="font-size:2.1rem;margin-bottom:0.5rem;">Medical Services</h1>
+      <p style="opacity:0.9;max-width:700px;">Comprehensive inpatient, outpatient, surgical, and diagnostic services under one roof.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div id="services-grid" class="grid-3">
+        <div style="grid-column:1/-1;text-align:center;padding:3rem;color:var(--text-muted);"><i class="fa-solid fa-spinner fa-spin"></i> Loading services...</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="cms-footer"></div>
+  <script src="/js/cms.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', async () => {
+      await CMS.boot();
+      const root = document.getElementById('services-grid');
+      try {
+        const items = await CMS.apiGet('/api/services');
+        root.innerHTML = items.length ? items.map(s => `
+          <div class="card">
+            ${s.imageUrl ? `<img src="${CMS.esc(s.imageUrl)}" alt="${CMS.esc(s.title)}" style="width:100%;height:190px;object-fit:cover;border-radius:8px;margin-bottom:1rem;" onerror="this.style.display='none'">` : ''}
+            <h3 style="font-size:1.15rem;color:var(--primary);margin-bottom:0.5rem;">
+              <i class="fa-solid ${CMS.esc(s.icon || 'fa-heart-pulse')}" style="color:var(--accent);margin-right:0.4rem;"></i>
+              ${CMS.esc(s.title)}
+            </h3>
+            <p style="font-size:0.92rem;color:var(--text-muted);">${CMS.esc(s.detailedDescription || s.shortDescription || '')}</p>
+          </div>
+        `).join('') : '<p style="color:var(--text-muted);">No services listed yet.</p>';
+      } catch (e) {
+        root.innerHTML = '<div style="grid-column:1/-1;text-align:center;color:var(--emergency);">Unable to load services.</div>';
+      }
+    });
+  </script>
+</body>
+</html>

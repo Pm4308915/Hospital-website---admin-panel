@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shreya Hospital</title>
+  <link rel="icon" type="image/png" href="/images/cropped-shreya-192x192.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div id="cms-topbar"></div>
+  <div id="cms-header"></div>
+  <section class="page-banner" style="background:linear-gradient(135deg,var(--primary),var(--primary-light));color:#fff;padding:2.5rem 0;">
+    <div class="container">
+      <h1 id="page-title" style="font-size:2rem;">Page</h1>
+      <p id="page-subtitle" style="opacity:0.9;"></p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container" style="max-width:860px;">
+      <div class="card" id="page-content" style="padding:2rem;line-height:1.8;">Loading...</div>
+    </div>
+  </section>
+  <div id="cms-footer"></div>
+  <script src="/js/cms.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', async () => {
+      await CMS.boot();
+      const slug = new URLSearchParams(window.location.search).get('slug');
+      if (!slug) {
+        document.getElementById('page-content').textContent = 'Page not specified.';
+        return;
+      }
+      try {
+        const p = await CMS.apiGet('/api/pages/' + encodeURIComponent(slug));
+        document.title = p.title + ' | Shreya Hospital';
+        document.getElementById('page-title').textContent = p.title;
+        document.getElementById('page-subtitle').textContent = p.subtitle || '';
+        document.getElementById('page-content').innerHTML = p.contentHtml || '';
+      } catch (e) {
+        document.getElementById('page-title').textContent = 'Page Not Found';
+        document.getElementById('page-content').textContent = 'The requested page does not exist or is unpublished.';
+      }
+    });
+  </script>
+</body>
+</html>

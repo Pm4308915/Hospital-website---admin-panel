@@ -7,6 +7,14 @@
 const API_BASE = '/api';
 let hospitalInfoPromise = null;
 
+async function getCsrfToken() {
+    const match = document.cookie.match(/(?:^|; )XSRF-TOKEN=([^;]*)/);
+    if (match) return decodeURIComponent(match[1]);
+    await fetch(`${API_BASE}/csrf`, { credentials: 'same-origin' }).catch(() => {});
+    const m2 = document.cookie.match(/(?:^|; )XSRF-TOKEN=([^;]*)/);
+    return m2 ? decodeURIComponent(m2[1]) : '';
+}
+
 document.addEventListener('DOMContentLoaded', () => {
     initNavigation();
     initStats();
@@ -502,9 +510,11 @@ async function initAppointmentWizard() {
         payload.consent = consentBox ? Boolean(consentBox.checked) : true;
 
         try {
+            const csrfToken = await getCsrfToken();
             const res = await fetch(`${API_BASE}/appointments`, {
                 method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
+                credentials: 'same-origin',
+                headers: { 'Content-Type': 'application/json', 'X-XSRF-TOKEN': csrfToken },
                 body: JSON.stringify(payload)
             });
 
@@ -611,9 +621,11 @@ function initContactForm() {
         payload.consent = consentBox ? Boolean(consentBox.checked) : true;
 
         try {
+            const csrfToken = await getCsrfToken();
             const res = await fetch(`${API_BASE}/contact`, {
                 method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
+                credentials: 'same-origin',
+                headers: { 'Content-Type': 'application/json', 'X-XSRF-TOKEN': csrfToken },
                 body: JSON.stringify(payload)
             });
 

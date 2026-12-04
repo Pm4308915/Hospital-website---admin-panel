@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Gallery | Shreya Hospital</title>
+  <link rel="icon" type="image/png" href="/images/cropped-shreya-192x192.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div id="cms-topbar"></div>
+  <div id="cms-header"></div>
+
+  <section class="page-banner" style="background:linear-gradient(135deg,var(--primary),var(--primary-light));color:#fff;padding:3rem 0;">
+    <div class="container">
+      <h1 style="font-size:2.1rem;margin-bottom:0.5rem;">Hospital Photo Gallery</h1>
+      <p style="opacity:0.9;max-width:700px;">Take a tour of our campus, modular operation theatres, intensive care units, and diagnostic centres.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div id="gallery-filters" style="display:flex;gap:0.6rem;flex-wrap:wrap;margin-bottom:2rem;"></div>
+      <div id="gallery-grid" class="grid-3">
+        <div style="grid-column:1/-1;text-align:center;padding:3rem;color:var(--text-muted);"><i class="fa-solid fa-spinner fa-spin"></i> Loading gallery...</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="cms-footer"></div>
+  <script src="/js/cms.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', async () => {
+      await CMS.boot();
+      const grid = document.getElementById('gallery-grid');
+      const filters = document.getElementById('gallery-filters');
+      let allImages = [];
+      let activeCat = 'All';
+
+      try {
+        allImages = await CMS.apiGet('/api/gallery');
+        const cats = ['All', ...new Set(allImages.map(i => i.category).filter(Boolean))];
+        filters.innerHTML = cats.map(c => `
+          <button type="button" class="btn btn-sm ${c === 'All' ? 'btn-primary' : 'btn-outline'}" data-cat="${CMS.esc(c)}">${CMS.esc(c)}</button>
+        `).join('');
+        filters.querySelectorAll('button').forEach(btn => {
+          btn.addEventListener('click', () => {
+            activeCat = btn.getAttribute('data-cat');
+            filters.querySelectorAll('button').forEach(b => b.className = 'btn btn-sm ' + (b === btn ? 'btn-primary' : 'btn-outline'));
+            render();
+          });
+        });
+        render();
+      } catch (e) {
+        grid.innerHTML = '<div style="grid-column:1/-1;text-align:center;color:var(--emergency);">Unable to load gallery.</div>';
+      }
+
+      function render() {
+        const list = activeCat === 'All' ? allImages : allImages.filter(i => i.category === activeCat);
+        grid.innerHTML = list.length ? list.map(i => `
+          <div class="card" style="padding:0;overflow:hidden;">
+            <img src="${CMS.esc(i.imageUrl)}" alt="${CMS.esc(i.title)}" style="width:100%;height:220px;object-fit:cover;" onerror="this.src='/images/our-hospital.png'">
+            <div style="padding:1.1rem;">
+              <span style="font-size:0.75rem;color:var(--secondary);font-weight:700;text-transform:uppercase;">${CMS.esc(i.category)}</span>
+              <h3 style="font-size:1.05rem;color:var(--primary);margin:0.25rem 0;">${CMS.esc(i.title)}</h3>
+              ${i.description ? `<p style="font-size:0.86rem;color:var(--text-muted);">${CMS.esc(i.description)}</p>` : ''}
+            </div>
+          </div>
+        `).join('') : '<p style="color:var(--text-muted);">No images in this category.</p>';
+      }
+    });
+  </script>
+</body>
+</html>
