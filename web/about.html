@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About {{hospital_name}} Ghaziabad | NABH Accredited Multi Speciality Hospital</title>
+  <meta name="description" content="Learn about {{hospital_name}} in {{short_address}}: our mission, vision, quality policy, medical team, NABH accreditation, and patient-centric healthcare philosophy since 2010.">
+  <link rel="canonical" href="{{base_url}}/about.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{hospital_name}}">
+  <meta property="og:title" content="About {{hospital_name}} Ghaziabad | NABH Accredited Multi Speciality Hospital">
+  <meta property="og:description" content="Mission, vision, quality policy, and patient safety standards at {{hospital_name}}, Shalimar Garden, Ghaziabad.">
+  <meta property="og:url" content="{{base_url}}/about.html">
+  <meta property="og:image" content="{{base_url}}/images/our-hospital.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="images/cropped-shreya-192x192.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  {{include:topbar}}
+  {{include:header}}
+
+  <!-- Hero Section -->
+  <section class="hero-section" style="padding: 3.5rem 0;">
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-badge"><i class="fa-solid fa-heart-pulse"></i> Patient-Centered Care</span>
+        <h1 class="hero-title" style="font-size: 2.3rem;">About {{hospital_name}} Ghaziabad</h1>
+        <p class="hero-subtitle">
+          A landmark healthcare institution in Shalimar Garden, offering medical care at par with global excellence, ethical practices, and complete patient satisfaction.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="section">
+    <div class="container">
+
+      <!-- Hospital Overview -->
+      <div class="two-col-feature" style="display: grid; grid-template-columns: 1.2fr 1fr; gap: 3rem; align-items: center; margin-bottom: 4rem;">
+        <div>
+          <span class="section-tag">Institutional Profile</span>
+          <h2 style="font-size: 2rem; color: var(--primary); margin: 0.5rem 0 1rem;">
+            Pioneering Multi-Speciality Healthcare in Western UP &amp; Delhi-NCR
+          </h2>
+          <p style="color: var(--text-body); margin-bottom: 1rem; line-height: 1.8;">
+            {{about}}
+          </p>
+          <p style="color: var(--text-body); margin-bottom: 1.5rem; line-height: 1.8;">
+            Our team comprises {{doctor_count}} dedicated specialist consultants trained at India's premier institutes. We pride ourselves on offering round-the-clock emergency care, specialized bone &amp; joint treatments, non-invasive cardiology, high-risk maternity care, and cutting-edge laparoscopic surgeries at affordable and transparent costs.
+          </p>
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <div style="background: var(--bg-subtle); padding: 1rem; border-radius: var(--radius-md); border: 1px solid var(--border-color); flex: 1; min-width: 140px;">
+              <h4 style="font-size: 1.5rem; color: var(--primary); font-weight: 800;">NABH</h4>
+              <p style="font-size: 0.8rem; color: var(--text-muted); font-weight: 600;">Accredited Quality</p>
+            </div>
+            <div style="background: var(--bg-subtle); padding: 1rem; border-radius: var(--radius-md); border: 1px solid var(--border-color); flex: 1; min-width: 140px;">
+              <h4 style="font-size: 1.5rem; color: var(--secondary); font-weight: 800;">{{doctor_count}}</h4>
+              <p style="font-size: 0.8rem; color: var(--text-muted); font-weight: 600;">Specialist Doctors</p>
+            </div>
+            <div style="background: var(--bg-subtle); padding: 1rem; border-radius: var(--radius-md); border: 1px solid var(--border-color); flex: 1; min-width: 140px;">
+              <h4 style="font-size: 1.5rem; color: var(--accent); font-weight: 800;">24x7</h4>
+              <p style="font-size: 0.8rem; color: var(--text-muted); font-weight: 600;">Emergency &amp; ICU</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <img src="images/our-hospital.png" alt="{{hospital_name}} Facility" style="border-radius: var(--radius-lg); box-shadow: var(--shadow-xl); width: 100%;" onerror="this.src='images/Trauma-Centre.jpg'">
+        </div>
+      </div>
+
+      <!-- Mission, Vision & Quality Policy Cards -->
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin-bottom: 4rem;">
+
+        <!-- Mission -->
+        <div style="background: #fff; border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 2rem; box-shadow: var(--shadow-sm); border-top: 4px solid var(--primary);">
+          <div style="width: 50px; height: 50px; border-radius: var(--radius-md); background: #e0f2fe; color: var(--secondary); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: 1.25rem;">
+            <i class="fa-solid fa-bullseye"></i>
+          </div>
+          <h3 style="font-size: 1.35rem; color: var(--text-dark); margin-bottom: 0.75rem;">Our Mission</h3>
+          <p style="color: var(--text-body); line-height: 1.7; font-size: 0.95rem;">
+            {{mission}}
+          </p>
+        </div>
+
+        <!-- Vision -->
+        <div style="background: #fff; border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 2rem; box-shadow: var(--shadow-sm); border-top: 4px solid var(--secondary);">
+          <div style="width: 50px; height: 50px; border-radius: var(--radius-md); background: #ecfdf5; color: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: 1.25rem;">
+            <i class="fa-solid fa-eye"></i>
+          </div>
+          <h3 style="font-size: 1.35rem; color: var(--text-dark); margin-bottom: 0.75rem;">Our Vision</h3>
+          <p style="color: var(--text-body); line-height: 1.7; font-size: 0.95rem;">
+            {{vision}}
+          </p>
+        </div>
+
+        <!-- Quality Policy -->
+        <div style="background: #fff; border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 2rem; box-shadow: var(--shadow-sm); border-top: 4px solid var(--accent);">
+          <div style="width: 50px; height: 50px; border-radius: var(--radius-md); background: #fef2f2; color: var(--emergency); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: 1.25rem;">
+            <i class="fa-solid fa-certificate"></i>
+          </div>
+          <h3 style="font-size: 1.35rem; color: var(--text-dark); margin-bottom: 0.75rem;">Quality Policy</h3>
+          <p style="color: var(--text-body); line-height: 1.7; font-size: 0.95rem;">
+            {{quality_policy}}
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Core Values & Patient Safety -->
+      <div style="background: var(--bg-subtle); border-radius: var(--radius-lg); padding: 3rem; border: 1px solid var(--border-color);">
+        <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+          <span class="section-tag">Patient Safety Commitment</span>
+          <h3 style="font-size: 1.85rem; color: var(--text-dark); margin: 0.5rem 0 1rem;">
+            "Patient Safety Means Everything To Us"
+          </h3>
+          <p style="color: var(--text-body); line-height: 1.8; font-size: 1rem; margin-bottom: 2rem;">
+            At {{hospital_name}}, we ensure each and every patient is in good, trustworthy hands. We operate with full dedication and devotion, remaining patient-centered in all our clinical acts. To ensure absolute transparency, security, and safety, we maintain 24-hour recorded audio and video monitoring systems across clinical corridors, ICU, and emergency triage areas.
+          </p>
+          <a href="appointment.html" class="btn btn-primary btn-lg">
+            <i class="fa-regular fa-calendar-check"></i> Book an OPD Consultation
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  {{include:footer}}
+
+  <script src="js/app.js"></script>
+</body>
+</html>

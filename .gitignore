@@ -1,0 +1,19 @@
+# Compiled Java artifacts
+bin/
+target/
+*.class
+*.jar
+*.war
+
+# Private runtime logs and credentials
+private/*.log
+private/admin.properties
+
+# OS / IDE / Python artifacts
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.idea/
+*.iml
+.vscode/

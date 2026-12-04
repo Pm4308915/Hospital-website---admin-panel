@@ -1,0 +1,106 @@
+  <!-- ==========================================================================
+       SITE FOOTER
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Col 1: About Hospital -->
+        <div class="footer-col">
+          <h4>{{hospital_name}}</h4>
+          <p>
+            {{hospital_name}} is a premier NABH-accredited multi-speciality hospital in {{short_address}}, offering compassionate, high-standard clinical care at affordable cost since 2010.
+          </p>
+          <div style="display:flex; gap:0.75rem; font-size:1.2rem; margin-top:1rem;">
+            <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook" style="color:#94a3b8;"></i></a>
+            <a href="https://wa.me/{{whatsapp_number}}" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" style="color:#25d366;"></i></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube" style="color:#ef4444;"></i></a>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="about"><i class="fa-solid fa-angle-right"></i> About Us</a></li>
+            <li><a href="doctors"><i class="fa-solid fa-angle-right"></i> Find a Doctor</a></li>
+            <li><a href="appointment"><i class="fa-solid fa-angle-right"></i> Book Appointment</a></li>
+            <li><a href="specialties"><i class="fa-solid fa-angle-right"></i> Specialties</a></li>
+            <li><a href="facilities"><i class="fa-solid fa-angle-right"></i> Hospital Facilities</a></li>
+            <li><a href="panels"><i class="fa-solid fa-angle-right"></i> Cashless TPA List</a></li>
+            <li><a href="contact"><i class="fa-solid fa-angle-right"></i> Contact Us</a></li>
+            <li><a href="privacy"><i class="fa-solid fa-angle-right"></i> Privacy Policy</a></li>
+            <li><a href="admin"><i class="fa-solid fa-lock"></i> Staff Admin Portal</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Key Departments -->
+        <div class="footer-col">
+          <h4>Departments</h4>
+          <ul class="footer-links">
+            <li><a href="specialties.html#orthopaedics"><i class="fa-solid fa-angle-right"></i> Orthopaedics &amp; Spine</a></li>
+            <li><a href="specialties.html#cardiology"><i class="fa-solid fa-angle-right"></i> Cardiology &amp; Echo</a></li>
+            <li><a href="specialties.html#gynaecology"><i class="fa-solid fa-angle-right"></i> Obstetrics &amp; Gynae</a></li>
+            <li><a href="specialties.html#paediatrics"><i class="fa-solid fa-angle-right"></i> Paediatrics &amp; NICU</a></li>
+            <li><a href="specialties.html#medicine"><i class="fa-solid fa-angle-right"></i> General Medicine</a></li>
+            <li><a href="specialties.html#surgery"><i class="fa-solid fa-angle-right"></i> Laparoscopic Surgery</a></li>
+            <li><a href="specialties.html#ent"><i class="fa-solid fa-angle-right"></i> ENT &amp; Sinus Care</a></li>
+            <li><a href="specialties.html#dental"><i class="fa-solid fa-angle-right"></i> Dental Care &amp; RCT</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Contact & Hours -->
+        <div class="footer-col">
+          <h4>Hospital Contact</h4>
+          <ul class="footer-contact-list">
+            <li>
+              <i class="fa-solid fa-location-dot"></i>
+              <span>{{address}} ({{landmark}})</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-phone"></i>
+              <span>{{helpline}}</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-calendar-check"></i>
+              <span>OPD Helpline: {{appointment_mobile}}</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-microscope"></i>
+              <span>Diagnostics: {{diagnostics_mobile}}</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope"></i>
+              <span>{{email}}</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; {{year}} {{hospital_name}}, Ghaziabad. All Rights Reserved. (NABH Accredited).
+        </div>
+        <div>
+          <a href="privacy" style="color: #94a3b8; text-decoration: underline;">Privacy Policy</a> &bull;
+          <a href="admin" style="color: #94a3b8; text-decoration: underline;"><i class="fa-solid fa-lock"></i> Staff Login</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       FLOATING QUICK ACTION BUTTONS
+       ========================================================================== -->
+  <div class="floating-actions">
+    <a href="https://wa.me/{{whatsapp_number}}?text=Hello%20Shreya%20Hospital,%20I%20would%20like%20to%20enquire%20about%20doctor%20consultation." target="_blank" rel="noopener" class="float-btn float-whatsapp" data-tooltip="WhatsApp Us" aria-label="WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <a href="tel:{{phone_href}}" class="float-btn float-emergency" data-tooltip="24x7 Emergency" aria-label="Call Emergency">
+      <i class="fa-solid fa-truck-medical"></i>
+    </a>
+    <a href="appointment.html" class="float-btn float-call" data-tooltip="Book Appointment" aria-label="Book Appointment">
+      <i class="fa-regular fa-calendar-check"></i>
+    </a>
+  </div>

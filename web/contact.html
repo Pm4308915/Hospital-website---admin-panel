@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us &amp; Hospital Location | {{hospital_name}} Ghaziabad</title>
+  <meta name="description" content="Contact {{hospital_name}} in {{short_address}}. Helplines: {{helpline}}, Appointment: {{appointment_mobile}}, Diagnostics: {{diagnostics_mobile}}. Directions &amp; inquiry form.">
+  <link rel="canonical" href="{{base_url}}/contact.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{hospital_name}}">
+  <meta property="og:title" content="Contact Us &amp; Hospital Location | {{hospital_name}} Ghaziabad">
+  <meta property="og:description" content="24x7 emergency helplines, OPD appointment desk, diagnostics contact, directions, and inquiry form for {{hospital_name}}.">
+  <meta property="og:url" content="{{base_url}}/contact.html">
+  <meta property="og:image" content="{{base_url}}/images/our-hospital.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="images/cropped-shreya-192x192.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  {{include:topbar}}
+  {{include:header}}
+
+  <!-- Hero Section -->
+  <section class="hero-section" style="padding: 3rem 0;">
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-badge"><i class="fa-solid fa-location-dot"></i> Ghaziabad, Delhi-NCR</span>
+        <h1 class="hero-title" style="font-size: 2.3rem;">Contact {{hospital_name}}</h1>
+        <p class="hero-subtitle">
+          Located centrally in Shalimar Garden, Sahibabad, Ghaziabad with round-the-clock emergency, OPD consults, diagnostics, and dedicated TPA helpdesks.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Contact Section -->
+  <main class="section">
+    <div class="container">
+
+      <div class="two-col-contact" style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-bottom: 3.5rem;">
+
+        <!-- Contact Details Column -->
+        <div>
+          <span class="section-tag">Direct Lines</span>
+          <h2 style="font-size: 1.85rem; color: var(--primary); margin: 0.5rem 0 1.5rem;">Get In Touch With Us</h2>
+
+          <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+
+            <div style="display: flex; gap: 1rem; align-items: flex-start;">
+              <div style="width: 48px; height: 48px; border-radius: var(--radius-md); background: var(--secondary-light); color: var(--secondary); display: flex; align-items: center; justify-content: center; font-size: 1.25rem; flex-shrink: 0;">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <h4 style="font-size: 1.1rem; color: var(--text-dark); margin-bottom: 0.25rem;">Hospital Address</h4>
+                <p style="color: var(--text-body); font-size: 0.95rem;">
+                  {{address}}<br>
+                  <span style="font-size: 0.85rem; color: var(--text-muted);">({{landmark}})</span>
+                </p>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 1rem; align-items: flex-start;">
+              <div style="width: 48px; height: 48px; border-radius: var(--radius-md); background: var(--emergency-light); color: var(--emergency); display: flex; align-items: center; justify-content: center; font-size: 1.25rem; flex-shrink: 0;">
+                <i class="fa-solid fa-phone-volume"></i>
+              </div>
+              <div>
+                <h4 style="font-size: 1.1rem; color: var(--text-dark); margin-bottom: 0.25rem;">Reception &amp; Helplines ({{emergency_hours}})</h4>
+                <p style="color: var(--text-body); font-size: 0.95rem;">
+                  <strong>Phone:</strong> {{phones_list}}<br>
+                  <strong>Emergency Mobile:</strong> {{appointment_mobile}}
+                </p>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 1rem; align-items: flex-start;">
+              <div style="width: 48px; height: 48px; border-radius: var(--radius-md); background: var(--accent-light); color: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 1.25rem; flex-shrink: 0;">
+                <i class="fa-regular fa-calendar-check"></i>
+              </div>
+              <div>
+                <h4 style="font-size: 1.1rem; color: var(--text-dark); margin-bottom: 0.25rem;">OPD Appointment Desk</h4>
+                <p style="color: var(--text-body); font-size: 0.95rem;">
+                  <strong>Mobile:</strong> {{appointment_mobile}}<br>
+                  <strong>OPD Hours:</strong> {{opd_hours}}<br>
+                  <strong>WhatsApp Consultation:</strong> {{appointment_mobile}}
+                </p>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 1rem; align-items: flex-start;">
+              <div style="width: 48px; height: 48px; border-radius: var(--radius-md); background: #e0f2fe; color: var(--secondary); display: flex; align-items: center; justify-content: center; font-size: 1.25rem; flex-shrink: 0;">
+                <i class="fa-solid fa-microscope"></i>
+              </div>
+              <div>
+                <h4 style="font-size: 1.1rem; color: var(--text-dark); margin-bottom: 0.25rem;">Diagnostics Desk (CT / USG / Lab)</h4>
+                <p style="color: var(--text-body); font-size: 0.95rem;">
+                  <strong>Mobile:</strong> {{diagnostics_mobile}} (USG, ECG, Echo, CT-Scan, Digital X-Ray)
+                </p>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 1rem; align-items: flex-start;">
+              <div style="width: 48px; height: 48px; border-radius: var(--radius-md); background: #f1f5f9; color: var(--primary); display: flex; align-items: center; justify-content: center; font-size: 1.25rem; flex-shrink: 0;">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div>
+                <h4 style="font-size: 1.1rem; color: var(--text-dark); margin-bottom: 0.25rem;">Email Communication</h4>
+                <p style="color: var(--text-body); font-size: 0.95rem;">
+                  <strong>General:</strong> {{email}}<br>
+                  <strong>TPA &amp; Insurance:</strong> {{tpa_email}}
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Contact Form Column -->
+        <div>
+          <div style="background: #ffffff; border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 2rem; box-shadow: var(--shadow-md);">
+            <h3 style="font-size: 1.35rem; color: var(--text-dark); margin-bottom: 0.5rem;">Send Us an Inquiry</h3>
+            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.5rem;">
+              Fill in your details and our hospital clinical coordinator will reach out to you promptly.
+            </p>
+
+            <form id="contact-form">
+              <div class="form-group" style="margin-bottom: 1rem;">
+                <label for="contact-name">Your Full Name *</label>
+                <input type="text" id="contact-name" name="name" placeholder="Enter your full name" minlength="2" maxlength="100" required>
+              </div>
+
+              <div class="form-grid" style="margin-bottom: 1rem;">
+                <div class="form-group">
+                  <label for="contact-phone">Phone Number *</label>
+                  <input type="tel" id="contact-phone" name="phone" placeholder="10-digit mobile" pattern="[0-9]{10}" maxlength="10" title="Please enter a valid 10-digit mobile number" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-email">Email Address</label>
+                  <input type="email" id="contact-email" name="email" placeholder="name@example.com" maxlength="120">
+                </div>
+              </div>
+
+              <div class="form-group" style="margin-bottom: 1rem;">
+                <label for="contact-subject">Inquiry Subject</label>
+                <select id="contact-subject" name="subject">
+                  <option value="General OPD Consultation">General OPD Consultation</option>
+                  <option value="Cashless Insurance / TPA Query">Cashless Insurance / TPA Query</option>
+                  <option value="Diagnostic Tests (CT, USG, Lab)">Diagnostic Tests (CT, USG, Lab)</option>
+                  <option value="Surgery / Inpatient Admission">Surgery / Inpatient Admission</option>
+                  <option value="Other Feedback / Query">Other Feedback / Query</option>
+                </select>
+              </div>
+
+              <div class="form-group" style="margin-bottom: 1.25rem;">
+                <label for="contact-msg">Message / Query * <small style="color:var(--text-muted);font-weight:400;">(<span id="contact-char-count">0</span>/1000)</small></label>
+                <textarea id="contact-msg" name="message" rows="4" maxlength="1000" placeholder="How can we assist you?" required></textarea>
+              </div>
+
+              <!-- DPDP Act 2023 Consent Checkbox -->
+              <div class="consent-box">
+                <label class="consent-label" for="contact-consent">
+                  <input type="checkbox" id="contact-consent" name="consent" required>
+                  <span>
+                    I consent to <strong>{{hospital_name}}</strong> collecting and using my contact details and inquiry message to respond to my request, in accordance with the <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.
+                  </span>
+                </label>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                <i class="fa-regular fa-paper-plane"></i> Send Message
+              </button>
+            </form>
+
+            <div id="contact-response-box" style="display: none;"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Google Maps Embed -->
+      <div style="border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border-color); box-shadow: var(--shadow-sm);">
+        <iframe
+          title="{{hospital_name}} Location Map"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3500.419266185637!2d77.3429388!3d28.6771129!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfb7c199859f7%3A0xc3cfeb6fcf0fc002!2sShreya%20Hospital!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+          width="100%"
+          height="400"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+
+    </div>
+  </main>
+
+  {{include:footer}}
+
+  <script src="js/app.js"></script>
+</body>
+</html>

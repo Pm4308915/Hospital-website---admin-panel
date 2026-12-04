@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Not Found (404) | {{hospital_name}} Ghaziabad</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/png" href="images/cropped-shreya-192x192.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  {{include:topbar}}
+  {{include:header}}
+
+  <main class="section" style="text-align: center; padding: 5rem 1rem;">
+    <div class="container" style="max-width: 600px;">
+      <div style="font-size: 5rem; font-weight: 900; color: var(--secondary); line-height: 1; margin-bottom: 1rem;">404</div>
+      <h2 style="font-size: 2rem; color: var(--text-dark); margin-bottom: 1rem;">Page Not Found</h2>
+      <p style="color: var(--text-muted); font-size: 1.05rem; margin-bottom: 2rem;">
+        The requested medical page or section may have moved during our modern portal redesign.
+      </p>
+      <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+        <a href="index.html" class="btn btn-primary"><i class="fa-solid fa-house"></i> Go to Homepage</a>
+        <a href="doctors.html" class="btn btn-outline"><i class="fa-solid fa-user-doctor"></i> View Doctors</a>
+        <a href="appointment.html" class="btn btn-accent"><i class="fa-regular fa-calendar-check"></i> Book OPD</a>
+      </div>
+    </div>
+  </main>
+
+  {{include:footer}}
+
+  <script src="js/app.js"></script>
+</body>
+</html>

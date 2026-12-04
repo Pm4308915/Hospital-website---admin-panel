@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{hospital_name}} Ghaziabad | Best Multi Speciality Hospital in Shalimar Garden</title>
+  <meta name="description" content="{{hospital_name}} in {{short_address}}. {{accreditation}} Multi-Speciality Hospital providing 24x7 Emergency, Orthopaedics, Cardiology, Gynaecology, Paediatrics, ICU, and Cashless TPA facilities.">
+  <link rel="canonical" href="{{base_url}}/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{hospital_name}}">
+  <meta property="og:title" content="{{hospital_name}} Ghaziabad | Best Multi Speciality Hospital in Shalimar Garden">
+  <meta property="og:description" content="NABH Accredited &amp; CGHS Empanelled Multi-Speciality Hospital in Shalimar Garden, Ghaziabad providing 24x7 Emergency, Specialist OPD, ICU, and Cashless TPA care.">
+  <meta property="og:url" content="{{base_url}}/">
+  <meta property="og:image" content="{{base_url}}/images/our-hospital.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{hospital_name}} Ghaziabad | Multi Speciality Hospital">
+  <meta name="twitter:description" content="NABH Accredited Multi-Speciality Hospital in Shalimar Garden, Ghaziabad. Book OPD appointments online.">
+  <meta name="twitter:image" content="{{base_url}}/images/our-hospital.png">
+  <link rel="icon" type="image/png" href="images/cropped-shreya-192x192.png">
+
+  <!-- Modern Font Awesome & Styles -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  {{include:topbar}}
+  {{include:header}}
+
+  <!-- ==========================================================================
+       HERO SECTION
+       ========================================================================== -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fa-solid fa-award"></i> Trusted Multispeciality Care Since 2010
+        </div>
+        <h1 class="hero-title">
+          World-Class Healthcare with a Humane Touch in Ghaziabad
+        </h1>
+        <p class="hero-subtitle">
+          NABH-accredited multi-speciality hospital with {{doctor_count}} specialist consultants, 24x7 emergency &amp; trauma response, advanced modular OTs, and complete cashless facilities across {{panel_count}}+ insurance, TPA, and government panels.
+        </p>
+        <div class="hero-actions">
+          <a href="appointment.html" class="btn btn-accent btn-lg">
+            <i class="fa-regular fa-calendar-check"></i> Book OPD Appointment
+          </a>
+          <a href="doctors.html" class="btn btn-outline btn-lg" style="color: #fff; border-color: rgba(255,255,255,0.4);">
+            <i class="fa-solid fa-user-doctor"></i> Find a Doctor
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       QUICK ACTION CARDS
+       ========================================================================== -->
+  <section class="container quick-actions-bar" aria-label="Quick Patient Services">
+    <div class="quick-actions-grid">
+
+      <!-- Card 1: Find Doctor -->
+      <div class="quick-card">
+        <div>
+          <div class="quick-card-header">
+            <div class="quick-card-icon icon-blue">
+              <i class="fa-solid fa-user-doctor"></i>
+            </div>
+            <div>
+              <h3>Find a Doctor</h3>
+              <span style="font-size: 0.8rem; color: var(--secondary); font-weight:600;">{{doctor_count}} Specialists</span>
+            </div>
+          </div>
+          <p>Search across Orthopaedics, Cardiology, Gynaecology, Paediatrics, Medicine, Surgery &amp; ENT.</p>
+        </div>
+        <a href="doctors.html" class="quick-card-link" style="color: var(--secondary);">
+          View OPD Timings <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <!-- Card 2: Book Appointment -->
+      <div class="quick-card">
+        <div>
+          <div class="quick-card-header">
+            <div class="quick-card-icon icon-green">
+              <i class="fa-regular fa-calendar-check"></i>
+            </div>
+            <div>
+              <h3>Book Appointment</h3>
+              <span style="font-size: 0.8rem; color: var(--accent); font-weight:600;">Instant Confirmation</span>
+            </div>
+          </div>
+          <p>Schedule your outpatient consultation online with zero waiting time at the clinic.</p>
+        </div>
+        <a href="appointment.html" class="quick-card-link" style="color: var(--accent);">
+          Book Online Slot <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <!-- Card 3: 24x7 Emergency -->
+      <div class="quick-card">
+        <div>
+          <div class="quick-card-header">
+            <div class="quick-card-icon icon-red">
+              <i class="fa-solid fa-truck-medical"></i>
+            </div>
+            <div>
+              <h3>24x7 Emergency Care</h3>
+              <span style="font-size: 0.8rem; color: var(--emergency); font-weight:600;">Immediate Response</span>
+            </div>
+          </div>
+          <p>Critical care ICU, accident trauma triage, and rapid ambulance dispatch across Delhi-NCR.</p>
+        </div>
+        <a href="tel:{{phone_href}}" class="quick-card-link" style="color: var(--emergency);">
+          Call {{phone}} <i class="fa-solid fa-phone"></i>
+        </a>
+      </div>
+
+      <!-- Card 4: Cashless / TPA Panels -->
+      <div class="quick-card">
+        <div>
+          <div class="quick-card-header">
+            <div class="quick-card-icon icon-navy">
+              <i class="fa-solid fa-shield-heart"></i>
+            </div>
+            <div>
+              <h3>Cashless &amp; Insurance</h3>
+              <span style="font-size: 0.8rem; color: var(--primary); font-weight:600;">{{panel_count}} Empanelled Panels</span>
+            </div>
+          </div>
+          <p>Hassle-free cashless hospitalization for Star Health, Niva Bupa, CGHS, Ayushman &amp; all TPAs.</p>
+        </div>
+        <a href="panels.html" class="quick-card-link" style="color: var(--primary);">
+          Check Your Policy <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       HOSPITAL STATS STRIP
+       ========================================================================== -->
+  <section class="stats-strip">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <h4 id="stat-doctors">{{doctor_count}}</h4>
+          <p>Specialist Doctors</p>
+        </div>
+        <div class="stat-item">
+          <h4>100+</h4>
+          <p>Hospital Beds</p>
+        </div>
+        <div class="stat-item">
+          <h4>24x7</h4>
+          <p>Emergency &amp; Trauma</p>
+        </div>
+        <div class="stat-item">
+          <h4 id="stat-panels">{{panel_count}}</h4>
+          <p>Cashless Panels</p>
+        </div>
+        <div class="stat-item">
+          <h4 id="stat-departments">{{specialty_count}}</h4>
+          <p>Clinical Departments</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       CENTERS OF EXCELLENCE (SSR FROM specialties.json)
+       ========================================================================== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Clinical Departments</span>
+        <h2 class="section-title">Centers of Medical Excellence</h2>
+        <p class="section-desc">
+          {{hospital_name}} delivers integrated care across diverse medical and surgical disciplines, equipped with cutting-edge diagnostics and expert physicians.
+        </p>
+      </div>
+
+      <div class="specialties-grid">
+        {{render:specialties_home}}
+      </div>
+
+      <div style="text-align: center; margin-top: 2.5rem;">
+        <a href="specialties.html" class="btn btn-primary">
+          Explore All Clinical Specialties <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FEATURED SPECIALISTS (SSR FROM doctors.json WHERE featured=true)
+       ========================================================================== -->
+  <section class="section section-subtle">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Expert Medical Team</span>
+        <h2 class="section-title">Meet Our Leading Specialists</h2>
+        <p class="section-desc">
+          Experienced doctors with decades of clinical practice at top medical institutes in India, available for daily outpatient consultations.
+        </p>
+      </div>
+
+      <div class="doctors-grid">
+        {{render:featured_doctors}}
+      </div>
+
+      <div style="text-align: center; margin-top: 2.5rem;">
+        <a href="doctors.html" class="btn btn-primary btn-lg">
+          <i class="fa-solid fa-list"></i> View All {{doctor_count}} Doctors &amp; Timings
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       HOSPITAL FACILITIES SHOWCASE (SSR FROM facilities.json)
+       ========================================================================== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Modern Infrastructure</span>
+        <h2 class="section-title">Advanced Hospital Facilities</h2>
+        <p class="section-desc">
+          Engineered to support comprehensive diagnostics and emergency interventions with high patient safety standards.
+        </p>
+      </div>
+
+      <div class="facilities-grid">
+        {{render:facilities_home}}
+      </div>
+
+      <div style="text-align: center; margin-top: 2.5rem;">
+        <a href="facilities.html" class="btn btn-outline">
+          Explore All Diagnostic &amp; Hospital Facilities <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       CASHLESS & TPA PANELS TICKER
+       ========================================================================== -->
+  <section class="panels-ticker">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 2rem;">
+        <span class="section-tag">Cashless Hospitalization</span>
+        <h3 style="font-size: 1.6rem; font-weight: 700; color: var(--text-dark);">
+          Empanelled with {{panel_count}} Leading Health Insurance, TPA &amp; Govt Panels
+        </h3>
+        <p style="color: var(--text-muted); font-size: 0.95rem;">
+          Enjoy zero out-of-pocket stress for covered treatments. Our in-house TPA helpdesk assists you with instant pre-authorization.
+        </p>
+      </div>
+
+      <div class="panels-grid">
+        <div class="panel-card"><img src="images/63207cafaf68ca072f8192df_TPA__medi-assist-e1689917123260-150x150.png" alt="Medi Assist" style="max-height:40px; margin:auto;" onerror="this.outerHTML='Medi Assist TPA'"></div>
+        <div class="panel-card"><img src="images/Niva-Bupa-Health-Insurance-Co-Ltd.png" alt="Niva Bupa" style="max-height:35px; margin:auto;" onerror="this.outerHTML='Niva Bupa'"></div>
+        <div class="panel-card"><img src="images/SBI-General-Insurance-Company-Limited.png" alt="SBI General" style="max-height:35px; margin:auto;" onerror="this.outerHTML='SBI General'"></div>
+        <div class="panel-card"><img src="images/National-Insurance-Co.-Ltd.jpg" alt="National Insurance" style="max-height:35px; margin:auto;" onerror="this.outerHTML='National Insurance'"></div>
+        <div class="panel-card"><img src="images/The-New-IndiaAssurance-Co.Ltd_.png" alt="New India Assurance" style="max-height:35px; margin:auto;" onerror="this.outerHTML='New India Assurance'"></div>
+        <div class="panel-card"><img src="images/Paramount_Newlogo.png" alt="Paramount TPA" style="max-height:35px; margin:auto;" onerror="this.outerHTML='Paramount TPA'"></div>
+        <div class="panel-card"><img src="images/United-India-Insurance-Company-Limited.png" alt="United India" style="max-height:35px; margin:auto;" onerror="this.outerHTML='United India'"></div>
+        <div class="panel-card"><img src="images/Go-Digit-General-Insurance-Limited.png" alt="Go Digit" style="max-height:30px; margin:auto;" onerror="this.outerHTML='Go Digit'"></div>
+      </div>
+
+      <div style="text-align: center; margin-top: 1.5rem;">
+        <p style="font-size:0.875rem; color:var(--text-muted);">
+          Also empanelled for <strong>CGHS, Ayushman Bharat (PM-JAY), Delhi Police, ECHS, Delhi Jal Board, DDA</strong> &amp; more.
+          <a href="panels.html" style="font-weight:600; text-decoration:underline;">View Complete Panel List &amp; Guidance</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       EMERGENCY CALLOUT STRIP
+       ========================================================================== -->
+  <aside class="emergency-banner" aria-label="Urgent Emergency Callout">
+    <div class="container emergency-banner-inner">
+      <div class="emergency-info">
+        <h3>Need Emergency Medical Help or Ambulance?</h3>
+        <p>Our trauma specialists, emergency OT, and ICU units are on standby 24 hours a day, 365 days a year.</p>
+      </div>
+      <div class="emergency-hotline">
+        <a href="tel:{{phone_href}}" class="hotline-btn">
+          <i class="fa-solid fa-phone-volume"></i> {{phone}}
+        </a>
+        <a href="tel:{{appointment_mobile_href}}" class="hotline-btn" style="background:#111827; color:#fff;">
+          <i class="fa-solid fa-mobile-screen"></i> {{appointment_mobile}}
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  {{include:footer}}
+
+  <script src="js/app.js"></script>
+</body>
+</html>

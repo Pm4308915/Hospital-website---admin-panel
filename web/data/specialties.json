@@ -1,0 +1,191 @@
+[
+  {
+    "id": "orthopaedics",
+    "name": "Orthopaedics & Joint Replacement",
+    "icon": "fa-bone",
+    "image": "images/Orthopedic-Top-Bone-Specialist.jpg",
+    "badge": "Center of Excellence",
+    "featured": true,
+    "opd_available": true,
+    "summary": "Comprehensive surgical and non-surgical care for bone fractures, complex trauma, spine surgery, joint replacement (knee & hip), and sports medicine.",
+    "procedures": [
+      "Total Knee Replacement (TKR)",
+      "Total Hip Replacement (THR)",
+      "Arthroscopic Knee & Shoulder Surgery",
+      "Endoscopic Spine Surgery",
+      "Kyphoplasty & Vertebroplasty",
+      "Fracture & Complex Trauma Fixation",
+      "Back Pain & Slipped Disc Treatments"
+    ]
+  },
+  {
+    "id": "cardiology",
+    "name": "Cardiac Sciences / Cardiology",
+    "icon": "fa-heart-pulse",
+    "image": "images/picture-for-cardiology.jpg",
+    "badge": "24x7 Cardiac Care",
+    "featured": true,
+    "opd_available": true,
+    "summary": "State-of-the-art non-invasive cardiac evaluation, intensive coronary care monitoring, 2D Echocardiography, TMT, and preventative heart screening.",
+    "procedures": [
+      "2D Echocardiography (ECHO)",
+      "Treadmill Test (TMT)",
+      "Holter Monitoring",
+      "Emergency Coronary ICU Care",
+      "Hypertension & Heart Failure Management",
+      "Arrhythmia Diagnosis",
+      "Cardiac Health Packages"
+    ]
+  },
+  {
+    "id": "gynaecology",
+    "name": "Obstetrics & Gynaecology",
+    "icon": "fa-baby",
+    "image": "images/Prashanth-Web-Banner-Gynaecology-1601x451.jpg",
+    "badge": "Women & Child Care",
+    "featured": true,
+    "opd_available": true,
+    "summary": "Comprehensive maternity care, high-risk pregnancy management, painless normal delivery, laparoscopic gynaecological surgeries, and fertility support.",
+    "procedures": [
+      "Complete Pregnancy & Antenatal Care",
+      "High-Risk Pregnancy Unit",
+      "Painless Delivery / Normal Delivery",
+      "Caesarean Section (C-Section)",
+      "Laparoscopic Hysterectomy & Myomectomy",
+      "PCOD / PCOS Treatment",
+      "Cervical Cancer Screening (Pap Smear)"
+    ]
+  },
+  {
+    "id": "paediatrics",
+    "name": "Paediatrics & Neonatology (NICU)",
+    "icon": "fa-children",
+    "image": "images/paediatrics.jpg",
+    "badge": "24x7 Neonatal Unit",
+    "featured": true,
+    "opd_available": true,
+    "summary": "Dedicated child health center with Level-II Neonatal Intensive Care Unit (NICU), pediatric emergencies, growth screening, and vaccination clinic.",
+    "procedures": [
+      "Neonatal Intensive Care (NICU)",
+      "Phototherapy for Newborn Jaundice",
+      "Pediatric Emergency & Inpatient Care",
+      "Complete Childhood Vaccination Schedule",
+      "Pediatric Asthma & Allergy Clinic",
+      "Growth & Developmental Assessment",
+      "Childhood Infectious Disease Care"
+    ]
+  },
+  {
+    "id": "medicine",
+    "name": "General & Internal Medicine",
+    "icon": "fa-stethoscope",
+    "image": "images/General-Medicine-Doctors-in-ghaziabad-1.png",
+    "badge": "Primary & Chronic Care",
+    "featured": false,
+    "opd_available": true,
+    "summary": "Comprehensive diagnosis and long-term management of diabetes, hypertension, thyroid disorders, seasonal fevers (Dengue, Typhoid, Malaria), and geriatric care.",
+    "procedures": [
+      "Diabetes & Metabolic Syndrome Management",
+      "Hypertension & Thyroid Disorders",
+      "Acute Fever, Dengue, Typhoid & Malaria Care",
+      "Respiratory & Gastrointestinal Infections",
+      "Adult Preventive Health Checkups",
+      "Geriatric & Multi-System Medical Care"
+    ]
+  },
+  {
+    "id": "surgery",
+    "name": "General & Laparoscopic Surgery",
+    "icon": "fa-syringe",
+    "image": "images/shreya-hospital-general-surgery.jpg",
+    "badge": "Advanced Modular OTs",
+    "featured": true,
+    "opd_available": true,
+    "summary": "Advanced minimally invasive keyhole procedures and open surgeries delivered with shorter hospital stays and rapid postoperative recovery.",
+    "procedures": [
+      "Laparoscopic Cholecystectomy (Gallbladder)",
+      "Laparoscopic Hernia Repair (Inguinal / Umbilical)",
+      "Laparoscopic Appendectomy",
+      "Laser / Stapler Piles & Fistula Surgery",
+      "Hydrocele & Varicocele Repair",
+      "Diabetic Foot Care & Debridement",
+      "Trauma & Emergency Abdominal Surgeries"
+    ]
+  },
+  {
+    "id": "emergency",
+    "name": "24x7 Emergency, Trauma & Critical Care (ICU)",
+    "icon": "fa-truck-medical",
+    "image": "images/emergency-department_0.jpg",
+    "badge": "Round-The-Clock Service",
+    "featured": true,
+    "opd_available": false,
+    "summary": "State-of-the-art emergency unit equipped with triage, ventilators, multipara monitors, crash carts, and dedicated emergency doctors on duty 24/7.",
+    "procedures": [
+      "Accident & Polytrauma Resuscitation",
+      "Intensive Care Unit (ICU) Monitoring",
+      "Advanced Cardiac Life Support (ACLS)",
+      "Stroke & Acute Poisoning Management",
+      "24x7 Advanced Life Support Ambulance",
+      "Emergency Minor & Major OT",
+      "Immediate Diagnostic Imaging & Blood Tests"
+    ]
+  },
+  {
+    "id": "ent",
+    "name": "ENT (Otorhinolaryngology)",
+    "icon": "fa-head-side-mask",
+    "image": "images/Otorhinolaryngology-ENT-Doctors.png",
+    "badge": "Advanced Diagnostic Care",
+    "featured": false,
+    "opd_available": true,
+    "summary": "Modern diagnostics and microsurgeries for ear, nose, throat, head and neck conditions, sinus disorders, and speech/hearing therapies.",
+    "procedures": [
+      "Endoscopic Sinus Surgery (FESS)",
+      "Microscopic Ear Surgery & Tympanoplasty",
+      "Tonsillectomy & Adenoidectomy",
+      "Septoplasty (Deviated Nasal Septum)",
+      "Vertigo & Balance Clinic",
+      "Pure Tone Audiometry (Hearing Tests)",
+      "Foreign Body Removal (Ear, Nose, Throat)"
+    ]
+  },
+  {
+    "id": "dental",
+    "name": "Dental Care & Maxillofacial Surgery",
+    "icon": "fa-tooth",
+    "image": "images/Dental-Doctors.png",
+    "badge": "Painless Dentistry",
+    "featured": false,
+    "opd_available": true,
+    "summary": "Full spectrum of modern dental treatments including single-sitting RCTs, implants, pediatric dentistry, orthodontics/braces, and oral surgery.",
+    "procedures": [
+      "Single-Sitting Root Canal Treatment (RCT)",
+      "Zirconia & Ceramic Dental Crowns",
+      "Orthodontic Aligners & Braces",
+      "Pedodontic (Child) Dental Procedures",
+      "Teeth Whitening & Scaling/Polishing",
+      "Surgical Extraction of Impacted Wisdom Teeth",
+      "Complete & Partial Dentures"
+    ]
+  },
+  {
+    "id": "diagnostics",
+    "name": "Diagnostics, Radiology & Pathology",
+    "icon": "fa-microscope",
+    "image": "images/pathology-lab-test.png",
+    "badge": "In-House 24x7 Lab",
+    "featured": false,
+    "opd_available": false,
+    "summary": "Fully automated clinical pathology laboratory and advanced imaging center offering CT-Scan, USG Colour Doppler, Digital X-Ray, ECHO, and Endoscopy.",
+    "procedures": [
+      "Multi-Slice CT Scan (Head, Chest, Abdomen, Spine)",
+      "Ultrasound & 3D/4D Colour Doppler",
+      "Digital X-Ray & OPG Dental Radiography",
+      "24x7 Automated Pathology & Biochemistry",
+      "2D Echocardiography & TMT",
+      "Pulmonary Function Test (PFT)",
+      "Upper GI Endoscopy"
+    ]
+  }
+]

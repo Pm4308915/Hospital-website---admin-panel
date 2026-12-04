@@ -1,0 +1,79 @@
+[
+  {
+    "title": "24x7 Accident & Trauma Center",
+    "desc": "Round-the-clock emergency medical response for road accidents, fractures, head trauma, and acute critical conditions with dedicated emergency medical officers.",
+    "image": "images/Trauma-Centre.jpg",
+    "highlight": "24x7 Active",
+    "featured": false
+  },
+  {
+    "title": "Modular Operation Theatres",
+    "desc": "State-of-the-art laminar air flow surgical suites equipped with HEPA filtration, C-Arm fluoroscopy, modern anaesthesia workstations, and laparoscopy towers.",
+    "image": "images/Operation-theaters.jpg",
+    "highlight": "Zero Infection OT",
+    "featured": true
+  },
+  {
+    "title": "Multi-Slice CT Scan & 3D Imaging",
+    "desc": "High-resolution spiral CT imaging for brain, PNS, HRCT chest, spine, whole abdomen, and 3D joint reconstructions with rapid digital reporting.",
+    "image": "images/CT-Scan.jpg",
+    "highlight": "Radiology",
+    "featured": true
+  },
+  {
+    "title": "Intensive Care Units (ICU & NICU)",
+    "desc": "Modern intensive monitoring with invasive/non-invasive ventilators, continuous multiparameter patient telemetry, centralized oxygen, and critical care intensivists.",
+    "image": "images/ICU.jpg",
+    "highlight": "Critical Care",
+    "featured": true
+  },
+  {
+    "title": "Ultrasound & Colour Doppler (USG)",
+    "desc": "Advanced 3D/4D ultrasound for whole abdomen, obstetric fetal well-being, TVS, follicular studies, doppler studies, and USG-guided procedures.",
+    "image": "images/ultrasound-services.png",
+    "highlight": "Ultrasound",
+    "featured": false
+  },
+  {
+    "title": "Digital X-Ray & OPG",
+    "desc": "Instant high-definition digital radiography for chest, bones, joints, HSG, IVP, and full-mouth Orthopantomogram (OPG) dental scans.",
+    "image": "images/X-RAY.jpg",
+    "highlight": "Radiography",
+    "featured": false
+  },
+  {
+    "title": "24x7 In-House Chemist & Pharmacy",
+    "desc": "Fully stocked in-house pharmacy providing genuine prescription medicines, emergency critical care injectables, and surgical consumables round-the-clock.",
+    "image": "images/Chemist-Shop.jpg",
+    "highlight": "24x7 In-House",
+    "featured": true
+  },
+  {
+    "title": "24x7 Advanced Life Support Ambulance",
+    "desc": "Oxygen-fitted patient transport vehicles staffed with trained emergency paramedics for rapid response across Ghaziabad, Sahibabad, and Delhi-NCR.",
+    "image": "images/Ambulance.jpg",
+    "highlight": "Emergency Transit",
+    "featured": false
+  },
+  {
+    "title": "Fully Automated Pathology Lab",
+    "desc": "Comprehensive hematology, clinical biochemistry, serology, microbiology, and routine wellness checkup packages with fast turnaround times.",
+    "image": "images/pathology-lab-test.png",
+    "highlight": "Diagnostics",
+    "featured": false
+  },
+  {
+    "title": "Day Care Surgeries & Dialysis",
+    "desc": "Convenient day care admission allowing patients to undergo short procedures, minor surgeries, or observation and return home the same day.",
+    "image": "images/Day-Care.jpg",
+    "highlight": "Same Day Discharge",
+    "featured": false
+  },
+  {
+    "title": "Home Healthcare & Sample Collection",
+    "desc": "Doorstep blood sample collection, home nursing assistance, and geriatric care support for patients unable to visit the hospital.",
+    "image": "images/home-services-icon.png",
+    "highlight": "Doorstep Care",
+    "featured": false
+  }
+]

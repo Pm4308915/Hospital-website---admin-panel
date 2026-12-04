@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clinical Specialties &amp; Centers of Excellence | {{hospital_name}} Ghaziabad</title>
+  <meta name="description" content="Explore clinical departments at {{hospital_name}}: Orthopaedics, Cardiology, Gynaecology, Paediatrics, General Medicine, Laparoscopic Surgery, Critical Care, ENT, Dental, and Advanced Diagnostics.">
+  <link rel="canonical" href="{{base_url}}/specialties.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{hospital_name}}">
+  <meta property="og:title" content="Clinical Specialties &amp; Centers of Excellence | {{hospital_name}} Ghaziabad">
+  <meta property="og:description" content="Explore {{specialty_count}} clinical specialties and surgical centers of excellence at {{hospital_name}}, Ghaziabad.">
+  <meta property="og:url" content="{{base_url}}/specialties.html">
+  <meta property="og:image" content="{{base_url}}/images/Orthopedic-Top-Bone-Specialist.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="images/cropped-shreya-192x192.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  {{include:topbar}}
+  {{include:header}}
+
+  <!-- Hero Section -->
+  <section class="hero-section" style="padding: 3.5rem 0;">
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-badge"><i class="fa-solid fa-stethoscope"></i> Multi-Speciality Excellence</span>
+        <h1 class="hero-title" style="font-size: 2.3rem;">Clinical Specialties &amp; Centers of Excellence</h1>
+        <p class="hero-subtitle">
+          From complex bone and spine reconstructions to round-the-clock emergency cardiology, neonatal care, and minimally invasive surgeries.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Specialties List (Server-Side Rendered from specialties.json for SEO) -->
+  <main class="section">
+    <div class="container">
+      {{render:specialties_full}}
+    </div>
+  </main>
+
+  {{include:footer}}
+
+  <script src="js/app.js"></script>
+</body>
+</html>

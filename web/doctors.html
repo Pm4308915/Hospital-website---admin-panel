@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Specialist Doctors &amp; OPD Timings | {{hospital_name}} Ghaziabad</title>
+  <meta name="description" content="Find {{doctor_count}} specialist doctors and check daily OPD consultation timings at {{hospital_name}}, {{short_address}}. Orthopaedics, Cardiology, Gynaecology, Paediatrics, Medicine, Surgery, Dental, and ENT.">
+  <link rel="canonical" href="{{base_url}}/doctors.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{hospital_name}}">
+  <meta property="og:title" content="Specialist Doctors &amp; OPD Timings | {{hospital_name}} Ghaziabad">
+  <meta property="og:description" content="Browse {{doctor_count}} specialist doctors, consultation schedules, and book OPD online at {{hospital_name}}.">
+  <meta property="og:url" content="{{base_url}}/doctors.html">
+  <meta property="og:image" content="{{base_url}}/images/our-hospital.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="images/cropped-shreya-192x192.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  {{include:topbar}}
+  {{include:header}}
+
+  <!-- Page Banner -->
+  <section class="hero-section" style="padding: 3rem 0;">
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-badge"><i class="fa-solid fa-user-doctor"></i> Outpatient Department (OPD)</span>
+        <h1 class="hero-title" style="font-size: 2.3rem;">Specialist Doctors &amp; OPD Timings</h1>
+        <p class="hero-subtitle">
+          {{doctor_count}} eminent physicians and surgeons dedicated to providing compassionate, evidence-based care. Check consultation hours and book your appointment directly.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Doctors Directory Section -->
+  <main class="section">
+    <div class="container">
+
+      <!-- Filter and Search Toolbar (Dropdown populated dynamically from specialties.json) -->
+      <div class="doctors-filter-bar">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="doctor-search" placeholder="Search by doctor name, qualification, or symptoms (e.g. knee pain, fever)...">
+        </div>
+        <div>
+          <select id="specialty-filter" class="filter-select" aria-label="Filter doctors by clinical department">
+            <option value="">-- All Clinical Departments --</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Doctors Grid (Dynamically loaded by app.js from /api/doctors) -->
+      <div id="doctors-grid" class="doctors-grid">
+        <div style="grid-column: 1 / -1; text-align: center; padding: 2rem; color: var(--text-muted);">
+          <i class="fa-solid fa-spinner fa-spin"></i> Loading specialist doctors...
+        </div>
+      </div>
+
+      <!-- OPD Information Box -->
+      <div style="background: var(--bg-subtle); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 2rem; margin-top: 3.5rem;">
+        <h3 style="font-size: 1.3rem; color: var(--text-dark); margin-bottom: 0.75rem;">
+          <i class="fa-solid fa-circle-info" style="color: var(--secondary);"></i> Guidelines for OPD Consultations
+        </h3>
+        <ul style="color: var(--text-body); font-size: 0.925rem; line-height: 1.8; padding-left: 1.25rem;">
+          <li>OPD Operating Hours: <strong>{{opd_hours}}</strong>.</li>
+          <li>Patients with online booked tokens are requested to report to the registration desk 15 minutes before their allotted time.</li>
+          <li>Emergency OPD &amp; Trauma services operate <strong>{{emergency_hours}}</strong>.</li>
+          <li>To enquire about doctor availability on national holidays or book tele-consultation, please call <strong>{{appointment_mobile}}</strong>.</li>
+        </ul>
+      </div>
+
+    </div>
+  </main>
+
+  {{include:footer}}
+
+  <script src="js/app.js"></script>
+</body>
+</html>

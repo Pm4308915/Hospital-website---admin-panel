@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy &amp; Patient Data Consent | {{hospital_name}} Ghaziabad</title>
+  <meta name="description" content="Privacy Policy and patient personal/health data handling practices at {{hospital_name}}, Shalimar Garden, Ghaziabad.">
+  <link rel="canonical" href="{{base_url}}/privacy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{hospital_name}}">
+  <meta property="og:title" content="Privacy Policy &amp; Patient Data Consent | {{hospital_name}}">
+  <meta property="og:description" content="How {{hospital_name}} collects, protects, and processes personal and clinical inquiry information.">
+  <meta property="og:url" content="{{base_url}}/privacy.html">
+  <meta property="og:image" content="{{base_url}}/images/our-hospital.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/png" href="images/cropped-shreya-192x192.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  {{include:topbar}}
+  {{include:header}}
+
+  <section class="hero-section" style="padding: 3rem 0;">
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-badge"><i class="fa-solid fa-user-shield"></i> Patient Privacy &amp; Consent</span>
+        <h1 class="hero-title" style="font-size: 2.3rem;">Privacy Policy</h1>
+        <p class="hero-subtitle">
+          How {{hospital_name}} collects, uses, and safeguards your personal and health-related details submitted through our online portal.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container" style="max-width: 860px;">
+      <div style="background: #fff; border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 2.5rem; box-shadow: var(--shadow-sm);">
+        <div style="background: #fefce8; border-left: 4px solid #eab308; padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem; font-size: 0.9rem; color: #713f12;">
+          <strong>Notice for Hospital Administration:</strong> Health and personal data collected online may fall under India's Digital Personal Data Protection (DPDP) Act, 2023. Please review and finalize this policy text and your internal retention/grievance procedures with qualified legal counsel before going live.
+        </div>
+
+        <h2 style="font-size: 1.4rem; color: var(--primary); margin-bottom: 0.75rem;">1. Information We Collect</h2>
+        <p style="margin-bottom: 1.25rem; color: var(--text-body);">
+          When you book an OPD consultation or submit a contact inquiry on our website, we collect only the information necessary to coordinate your care:
+        </p>
+        <ul style="padding-left: 1.5rem; margin-bottom: 1.75rem; color: var(--text-body); line-height: 1.8;">
+          <li><strong>Identity &amp; Contact Information:</strong> Patient full name, mobile phone number, optional email address, and gender/age.</li>
+          <li><strong>Appointment Preferences:</strong> Selected clinical specialty, preferred specialist doctor, date, and consultation time slot.</li>
+          <li><strong>Health / Inquiry Details:</strong> Brief symptoms or inquiry message voluntarily shared by you for clinical coordination.</li>
+        </ul>
+
+        <h2 style="font-size: 1.4rem; color: var(--primary); margin-bottom: 0.75rem;">2. Purpose of Processing</h2>
+        <p style="margin-bottom: 1.75rem; color: var(--text-body);">
+          Your details are used strictly to register your OPD token, assign the appropriate clinical department/doctor, confirm or reschedule appointments, and respond to your medical, diagnostic, or cashless TPA inquiries. We do not sell or share your personal information with third-party marketers.
+        </p>
+
+        <h2 style="font-size: 1.4rem; color: var(--primary); margin-bottom: 0.75rem;">3. Data Security &amp; Access</h2>
+        <p style="margin-bottom: 1.75rem; color: var(--text-body);">
+          Submitted booking and inquiry records are stored outside the public web root in restricted server storage accessible only to authorized hospital staff via authenticated administrative access. Always ensure you access this portal over HTTPS in production.
+        </p>
+
+        <h2 style="font-size: 1.4rem; color: var(--primary); margin-bottom: 0.75rem;">4. Your Rights &amp; Withdrawal of Consent</h2>
+        <p style="margin-bottom: 1.75rem; color: var(--text-body);">
+          Under applicable data protection principles (including India's DPDP Act, 2023), you may request access to, correction of, or deletion of personal data submitted via this website, or withdraw consent for follow-up communication, subject to mandatory medical record-keeping laws.
+        </p>
+
+        <h2 style="font-size: 1.4rem; color: var(--primary); margin-bottom: 0.75rem;">5. Contact &amp; Grievance Desk</h2>
+        <p style="color: var(--text-body); line-height: 1.8;">
+          For privacy queries, corrections, or data deletion requests, please contact:<br>
+          <strong>{{hospital_name}}</strong><br>
+          {{address}}<br>
+          <strong>Phone:</strong> {{helpline}} | <strong>Mobile:</strong> {{appointment_mobile}}<br>
+          <strong>Email:</strong> <a href="mailto:{{email}}">{{email}}</a>
+        </p>
+      </div>
+    </div>
+  </main>
+
+  {{include:footer}}
+
+  <script src="js/app.js"></script>
+</body>
+</html>
