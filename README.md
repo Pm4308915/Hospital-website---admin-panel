@@ -22,7 +22,7 @@ run.bat
 
 ### 3. Default Admin Credentials:
 - **Username**: `admin`
-- **Password**: `shreya@2026` *(ya `ShreyaAdmin@2026`)*
+-
 
 ---
 
@@ -87,7 +87,7 @@ web/admin/
 - Example:
   ```properties
   admin.username=admin
-  admin.password=shreya@2026
+  admin.password=
   ```
 - *Note: `private/` folder security ke liye HTTP par kabhi expose nahi hota.*
 
