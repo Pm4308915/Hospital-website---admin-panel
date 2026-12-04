@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Shreya Hospital Ghaziabad — Modern Healthcare Web Platform (Java)
 
 NABH Accredited & CGHS Empanelled Multi-Speciality Hospital in Shalimar Garden Ext-I, Ghaziabad.  
@@ -179,3 +180,6 @@ Project mein 2 automated test suites built-in hain:
    python test_server.py
    ```
    *(All tests PASSED: compilation, partials SSR, hot-reload, appointment tokens, clean URLs, and rate limiters)*
+=======
+# Hospital-website---admin-panel
+>>>>>>> 29cb22c86edbfc620533f55fff960df35c652ebd
